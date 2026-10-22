@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Audit summary in Bahasa Indonesia with red flags. Managers and admins only.</description>
+    <fullName>AI_Audit_Summary__c</fullName>
+    <label>AI Audit Summary</label>
+    <length>5000</length>
+    <type>LongTextArea</type>
+    <visibleLines>6</visibleLines>
+</CustomField>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>AI score 0-30: depth and authenticity of the meeting summary for the visit purpose.</description>
+    <fullName>AI_Summary_Score__c</fullName>
+    <label>AI Summary Score</label>
+    <precision>3</precision>
+    <scale>0</scale>
+    <type>Number</type>
+</CustomField>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Telemetry + AI consistency + AI summary (0-100). Blank until AI scoring is Scored, never a partial sum.</description>
+    <fullName>Total_Visit_Score__c</fullName>
+    <formula>IF(ISPICKVAL(AI_Scoring_Status__c, "Scored"), Telemetry_Score__c + AI_Consistency_Score__c + AI_Summary_Score__c, NULL)</formula>
+    <formulaTreatBlanksAs>BlankAsZero</formulaTreatBlanksAs>
+    <label>Total Visit Score</label>
+    <precision>18</precision>
+    <scale>0</scale>
+    <type>Number</type>
+</CustomField>

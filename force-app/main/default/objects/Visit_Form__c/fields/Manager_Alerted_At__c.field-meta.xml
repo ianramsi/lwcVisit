@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Set when the manager alert is queued. Guarantees one alert per visit.</description>
+    <fullName>Manager_Alerted_At__c</fullName>
+    <label>Manager Alerted At</label>
+    <type>DateTime</type>
+</CustomField>

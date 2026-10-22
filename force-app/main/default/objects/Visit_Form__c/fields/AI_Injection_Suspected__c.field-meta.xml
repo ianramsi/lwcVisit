@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <defaultValue>false</defaultValue>
+    <description>True when the evaluator suspects the meeting summary tried to instruct the AI.</description>
+    <fullName>AI_Injection_Suspected__c</fullName>
+    <label>AI Injection Suspected</label>
+    <type>Checkbox</type>
+</CustomField>

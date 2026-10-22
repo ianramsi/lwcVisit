@@ -1,0 +1,1274 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomLabels xmlns="http://soap.sforce.com/2006/04/metadata">
+    <labels>
+        <fullName>Visit_Err_Locked</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: edit on a locked visit</shortDescription>
+        <value>Kunjungan yang sudah selesai atau dibatalkan tidak dapat diubah.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Open_Visit_Exists</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: second open visit</shortDescription>
+        <value>Anda masih memiliki kunjungan yang sedang berjalan. Selesaikan atau batalkan kunjungan tersebut terlebih dahulu.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Notif_Auto_Cancel_Title</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Notification title: stale visit cancelled</shortDescription>
+        <value>Kunjungan dibatalkan otomatis</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Notif_Auto_Cancel_Body</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Notification body: stale visit cancelled</shortDescription>
+        <value>Kunjungan Anda melewati batas waktu dan telah dibatalkan otomatis.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Target_Not_Found</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: target missing or not visible</shortDescription>
+        <value>Target tidak ditemukan atau tidak dapat Anda akses.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Target_No_Location</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: target has no coordinates</shortDescription>
+        <value>Target belum memiliki koordinat. Perbarui alamat target atau pin lokasi Anda saat ini.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Target_Already_Located</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: rep tried to pin a located target</shortDescription>
+        <value>Target sudah memiliki koordinat. Hanya manajer yang dapat mengubah lokasinya.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Location_Required</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: device location missing or invalid</shortDescription>
+        <value>Lokasi perangkat belum tersedia. Aktifkan GPS lalu coba lagi.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Outside_Blocked</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: off-site check-in blocked. {0}=distance, {1}=radius</shortDescription>
+        <value>Anda berjarak {0} m dari target. Batas geofence {1} m, sehingga check-in di luar area tidak diizinkan.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Exception_Reason_Required</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: outside geofence without exception reason</shortDescription>
+        <value>Pilih alasan check-in di luar area untuk melanjutkan.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Exception_Reason_Invalid</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: exception reason not in the allowed list</shortDescription>
+        <value>Alasan check-in di luar area tidak valid.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Visit_Not_Found</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: visit missing or not visible</shortDescription>
+        <value>Kunjungan tidak ditemukan.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Not_Owner</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: caller does not own the visit</shortDescription>
+        <value>Hanya pemilik kunjungan yang dapat mengubah kunjungan ini.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Not_In_Progress</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: visit is completed or cancelled</shortDescription>
+        <value>Kunjungan sudah selesai atau dibatalkan dan tidak dapat diubah.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Cancel_Reason_Invalid</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: rep cancellation reason not allowed</shortDescription>
+        <value>Alasan pembatalan tidak valid.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Draft_Invalid</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: draft JSON or a value could not be read</shortDescription>
+        <value>Data kunjungan tidak valid. Periksa isian Anda lalu coba lagi.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Photo_Invalid</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: proof photo is not a JPEG</shortDescription>
+        <value>Foto tidak valid. Ambil foto langsung dari kamera perangkat.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Image_Too_Large</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: photo or signature image over the size limit</shortDescription>
+        <value>Ukuran gambar terlalu besar. Ulangi pengambilan.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Signature_Blank</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: signature payload is empty</shortDescription>
+        <value>Tanda tangan masih kosong. Minta klien menandatangani terlebih dahulu.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Signature_Invalid</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: signature is not a PNG</shortDescription>
+        <value>Tanda tangan tidak valid. Ulangi tanda tangan.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Signer_Name_Required</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: signer name missing</shortDescription>
+        <value>Nama penandatangan wajib diisi.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Decline_Reason_Invalid</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: signature decline reason not allowed</shortDescription>
+        <value>Alasan penolakan tanda tangan tidak valid.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Proof_Delete_Locked</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Trigger error: proof file of a completed or cancelled visit</shortDescription>
+        <value>Bukti kunjungan yang sudah selesai atau dibatalkan tidak dapat dihapus.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Account_Not_Owner</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: quick-create contact on an Account the rep does not own</shortDescription>
+        <value>Anda hanya dapat menambah kontak ke akun yang Anda miliki.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Contact_Required</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: quick-create contact without name or mobile</shortDescription>
+        <value>Nama dan nomor HP kontak wajib diisi.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Pax_Invalid</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: estimated pax not a positive whole number</shortDescription>
+        <value>Jumlah peserta harus bilangan bulat lebih dari nol.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Budget_Invalid</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: total estimated budget negative</shortDescription>
+        <value>Total estimasi anggaran tidak boleh negatif.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Event_Date_Invalid</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: target event date before check-in date</shortDescription>
+        <value>Tanggal acara tidak boleh sebelum tanggal check-in.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Contact_Other_Account</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: contact is not on the visit's Account</shortDescription>
+        <value>Kontak ini bukan bagian dari akun kunjungan.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Item_Purpose</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Check-out checklist item: visit purpose</shortDescription>
+        <value>tujuan kunjungan</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Item_Contact</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Check-out checklist item: contact met</shortDescription>
+        <value>kontak yang ditemui</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Item_Photo</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Check-out checklist item: proof photo</shortDescription>
+        <value>foto bukti kunjungan</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Item_Summary</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Check-out checklist item: meeting summary</shortDescription>
+        <value>ringkasan pertemuan</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Item_Signature</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Check-out checklist item: signature or declined reason</shortDescription>
+        <value>tanda tangan klien atau alasan tidak ditandatangani</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Checkout_Missing</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: check-out prerequisites missing. {0}=list of items</shortDescription>
+        <value>Lengkapi dulu sebelum check-out: {0}.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Pipeline_Convert_Needs_Lead</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: convert action on a visit that is not an unconverted Lead visit</shortDescription>
+        <value>Konversi lead hanya untuk kunjungan ke lead yang belum dikonversi.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Pipeline_Create_Needs_Account</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: create-opportunity action on a non-Account visit</shortDescription>
+        <value>Peluang baru hanya dapat dibuat untuk kunjungan ke akun.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Pipeline_Already_Linked</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: create-opportunity action when an opportunity is already linked</shortDescription>
+        <value>Kunjungan ini sudah terhubung ke peluang. Pilih perbarui peluang.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Event_Date_Required</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: create-opportunity without target event date</shortDescription>
+        <value>Isi tanggal target acara sebelum membuat peluang baru.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Pipeline_Update_Needs_Opp</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: update-opportunity action without a linked opportunity</shortDescription>
+        <value>Pilih peluang yang akan diperbarui terlebih dahulu.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Lead_Status_Missing</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Server error: no converted lead status configured in the org</shortDescription>
+        <value>Status konversi lead belum dikonfigurasi di org ini.</value>
+    </labels>
+    <labels>
+        <fullName>FV_App_Title</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Field Visit App Title</shortDescription>
+        <value>Kunjungan Lapangan</value>
+    </labels>
+    <labels>
+        <fullName>FV_Target_Account</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Target option Account</shortDescription>
+        <value>Perusahaan (Account)</value>
+    </labels>
+    <labels>
+        <fullName>FV_Target_Lead</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Target option Lead</shortDescription>
+        <value>Prospek (Lead)</value>
+    </labels>
+    <labels>
+        <fullName>FV_Search_Target</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Search target placeholder</shortDescription>
+        <value>Cari target kunjungan...</value>
+    </labels>
+    <labels>
+        <fullName>FV_Status_Located</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Target status located</shortDescription>
+        <value>Lokasi Terverifikasi</value>
+    </labels>
+    <labels>
+        <fullName>FV_Status_Rep_Pinned</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Target status rep pinned</shortDescription>
+        <value>Lokasi Di-pin Sales (Belum Diverifikasi)</value>
+    </labels>
+    <labels>
+        <fullName>FV_Status_No_Location</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Target status no location</shortDescription>
+        <value>Belum Ada Koordinat Lokasi</value>
+    </labels>
+    <labels>
+        <fullName>FV_Action_Update_Address</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Action update address</shortDescription>
+        <value>Perbarui Alamat</value>
+    </labels>
+    <labels>
+        <fullName>FV_Action_Pin_Location</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Action pin location</shortDescription>
+        <value>Pasang Pin Lokasi Saya</value>
+    </labels>
+    <labels>
+        <fullName>FV_Pin_Confirmation_Title</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Pin confirmation title</shortDescription>
+        <value>Konfirmasi Pasang Pin</value>
+    </labels>
+    <labels>
+        <fullName>FV_Pin_Confirmation_Body</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Pin confirmation body</shortDescription>
+        <value>Koordinat lokasi Anda saat ini akan disimpan sebagai lokasi resmi target ini sampai diverifikasi oleh Manajer. Lanjutkan?</value>
+    </labels>
+    <labels>
+        <fullName>FV_Btn_CheckIn</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Button Check In</shortDescription>
+        <value>Check-In Sekarang</value>
+    </labels>
+    <labels>
+        <fullName>FV_GPS_Acquiring</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>GPS acquiring status</shortDescription>
+        <value>Mengunci sinyal GPS...</value>
+    </labels>
+    <labels>
+        <fullName>FV_GPS_Accuracy</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>GPS accuracy indicator</shortDescription>
+        <value>Akurasi GPS: ±{0} meter</value>
+    </labels>
+    <labels>
+        <fullName>FV_Geofence_Warning_Title</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Geofence warning title</shortDescription>
+        <value>Peringatan: Di Luar Radius Kunjungan</value>
+    </labels>
+    <labels>
+        <fullName>FV_Geofence_Warning_Body</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Geofence warning body</shortDescription>
+        <value>Anda berada {0} m dari target (Maksimal radius {1} m). Check-in di luar radius akan mengurangi skor verifikasi kunjungan. Silakan pilih alasan:</value>
+    </labels>
+    <labels>
+        <fullName>FV_Geofence_Blocking_Title</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Geofence blocking title</shortDescription>
+        <value>Check-In Ditolak: Di Luar Radius</value>
+    </labels>
+    <labels>
+        <fullName>FV_Geofence_Blocking_Body</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Geofence blocking body</shortDescription>
+        <value>Anda berada {0} m dari target. Kebijakan perusahaan mewajibkan check-in dilakukan di dalam radius {1} m.</value>
+    </labels>
+    <labels>
+        <fullName>FV_Reason_Weak_GPS</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Reason weak GPS</shortDescription>
+        <value>Sinyal GPS Lemah / Di Dalam Gedung</value>
+    </labels>
+    <labels>
+        <fullName>FV_Reason_External_Meeting</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Reason external meeting</shortDescription>
+        <value>Bertemu di Luar Kantor (Kafe / Resto)</value>
+    </labels>
+    <labels>
+        <fullName>FV_Reason_Different_Branch</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Reason different branch</shortDescription>
+        <value>Cabang / Gedung Berbeda</value>
+    </labels>
+    <labels>
+        <fullName>FV_Btn_Confirm_CheckIn</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Button confirm check in</shortDescription>
+        <value>Konfirmasi Check-In</value>
+    </labels>
+    <labels>
+        <fullName>FV_Telemetry_Verified</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Telemetry verified pill</shortDescription>
+        <value>GPS Terverifikasi ({0}m)</value>
+    </labels>
+    <labels>
+        <fullName>FV_Telemetry_OffSite</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Telemetry off site pill</shortDescription>
+        <value>Check-In Luar Lokasi ({0}m)</value>
+    </labels>
+    <labels>
+        <fullName>FV_Action_Cancel_Visit</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Action cancel visit</shortDescription>
+        <value>Batalkan Kunjungan</value>
+    </labels>
+    <labels>
+        <fullName>FV_Cancel_Title</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Cancel title</shortDescription>
+        <value>Batalkan Kunjungan Saat Ini?</value>
+    </labels>
+    <labels>
+        <fullName>FV_Cancel_Body</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Cancel explanation</shortDescription>
+        <value>Membatalkan kunjungan akan menghapus sesi ini dan tidak akan menghasilkan skor aktivitas. Silakan pilih alasan pembatalan:</value>
+    </labels>
+    <labels>
+        <fullName>FV_Cancel_Reason_NoShow</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Cancel reason no show</shortDescription>
+        <value>Klien Tidak Berada di Tempat</value>
+    </labels>
+    <labels>
+        <fullName>FV_Cancel_Reason_WrongTarget</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Cancel reason wrong target</shortDescription>
+        <value>Salah Memilih Target Kunjungan</value>
+    </labels>
+    <labels>
+        <fullName>FV_Cancel_Reason_Rescheduled</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Cancel reason rescheduled</shortDescription>
+        <value>Jadwal Pertemuan Ditunda</value>
+    </labels>
+    <labels>
+        <fullName>FV_Step_Info</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Step 1 label</shortDescription>
+        <value>1. Informasi &amp; Foto</value>
+    </labels>
+    <labels>
+        <fullName>FV_Step_BANT</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Step 2 label</shortDescription>
+        <value>2. Kualifikasi BANT</value>
+    </labels>
+    <labels>
+        <fullName>FV_Step_Checkout</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Step 3 label</shortDescription>
+        <value>3. Check-Out</value>
+    </labels>
+    <labels>
+        <fullName>FV_Contact_Picker_Label</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Contact picker label</shortDescription>
+        <value>Kontak yang Ditemui (PIC)</value>
+    </labels>
+    <labels>
+        <fullName>FV_Btn_Quick_Create_Contact</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Button quick create contact</shortDescription>
+        <value>+ Buat Kontak Baru</value>
+    </labels>
+    <labels>
+        <fullName>FV_Purpose_Label</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Purpose field label</shortDescription>
+        <value>Tujuan Kunjungan</value>
+    </labels>
+    <labels>
+        <fullName>FV_Purpose_Initial</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Purpose Initial</shortDescription>
+        <value>Canvassing / Temuan Awal</value>
+    </labels>
+    <labels>
+        <fullName>FV_Purpose_FollowUp</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Purpose Follow-up</shortDescription>
+        <value>Follow-Up / Penawaran</value>
+    </labels>
+    <labels>
+        <fullName>FV_Purpose_Final</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Purpose Final</shortDescription>
+        <value>Konfirmasi Akhir / Kontrak</value>
+    </labels>
+    <labels>
+        <fullName>FV_Opp_Picker_Label</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Opp picker label</shortDescription>
+        <value>Hubungkan ke Peluang (Opportunity) Terbuka</value>
+    </labels>
+    <labels>
+        <fullName>FV_Prefill_Hint</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Prefill hint</shortDescription>
+        <value>Data BANT disalin dari kunjungan sebelumnya untuk peluang ini.</value>
+    </labels>
+    <labels>
+        <fullName>FV_Photo_Section_Title</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Photo section title</shortDescription>
+        <value>Foto Bukti Pertemuan</value>
+    </labels>
+    <labels>
+        <fullName>FV_Btn_Take_Photo</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Button take photo</shortDescription>
+        <value>Ambil Foto Kunjungan</value>
+    </labels>
+    <labels>
+        <fullName>FV_Btn_Retake_Photo</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Button retake photo</shortDescription>
+        <value>Foto Ulang</value>
+    </labels>
+    <labels>
+        <fullName>FV_BANT_Park_Label</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>BANT park label</shortDescription>
+        <value>Pilihan Unit Taman Safari</value>
+    </labels>
+    <labels>
+        <fullName>FV_BANT_EventType_Label</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>BANT event type label</shortDescription>
+        <value>Tipe Acara / Event</value>
+    </labels>
+    <labels>
+        <fullName>FV_BANT_Packages_Label</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>BANT packages label</shortDescription>
+        <value>Paket yang Diminati</value>
+    </labels>
+    <labels>
+        <fullName>FV_BANT_Pax_Label</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>BANT pax label</shortDescription>
+        <value>Estimasi Jumlah Peserta (Pax)</value>
+    </labels>
+    <labels>
+        <fullName>FV_BANT_Budget_Label</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>BANT budget label</shortDescription>
+        <value>Total Estimasi Budget (IDR)</value>
+    </labels>
+    <labels>
+        <fullName>FV_BANT_Date_Label</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>BANT date label</shortDescription>
+        <value>Target Tanggal Acara</value>
+    </labels>
+    <labels>
+        <fullName>FV_BANT_Summary_Label</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>BANT summary label</shortDescription>
+        <value>Ringkasan Pertemuan &amp; Catatan</value>
+    </labels>
+    <labels>
+        <fullName>FV_Consent_PDP</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>UU PDP Consent</shortDescription>
+        <value>Klien menyetujui pencatatan data kontak dan verifikasi kunjungan sesuai UU PDP No. 27/2022.</value>
+    </labels>
+    <labels>
+        <fullName>FV_Btn_Sign</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Button sign</shortDescription>
+        <value>Minta Tanda Tangan Klien</value>
+    </labels>
+    <labels>
+        <fullName>FV_Btn_Decline_Sign</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Button decline sign</shortDescription>
+        <value>Klien Tidak Dapat Tanda Tangan</value>
+    </labels>
+    <labels>
+        <fullName>FV_Sign_Declined_Reason</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sign declined reason label</shortDescription>
+        <value>Alasan Tidak Tanda Tangan</value>
+    </labels>
+    <labels>
+        <fullName>FV_Sign_Reason_Refused</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sign declined reason refused</shortDescription>
+        <value>Klien Menolak Menandatangani</value>
+    </labels>
+    <labels>
+        <fullName>FV_Sign_Reason_Unavailable</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sign declined reason unavailable</shortDescription>
+        <value>Penandatangan Tidak di Tempat</value>
+    </labels>
+    <labels>
+        <fullName>FV_Sign_Reason_Other</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Sign declined reason other</shortDescription>
+        <value>Alasan Lainnya</value>
+    </labels>
+    <labels>
+        <fullName>FV_Signer_Name_Label</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Signer name label</shortDescription>
+        <value>Nama Penandatangan</value>
+    </labels>
+    <labels>
+        <fullName>FV_Checklist_Title</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Checklist title</shortDescription>
+        <value>Daftar Kesiapan Check-Out</value>
+    </labels>
+    <labels>
+        <fullName>FV_Checklist_Purpose</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Checklist purpose</shortDescription>
+        <value>Tujuan Kunjungan Dipilih</value>
+    </labels>
+    <labels>
+        <fullName>FV_Checklist_Contact</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Checklist contact</shortDescription>
+        <value>Kontak PIC Terhubung</value>
+    </labels>
+    <labels>
+        <fullName>FV_Checklist_Photo</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Checklist photo</shortDescription>
+        <value>Foto Bukti Tersimpan</value>
+    </labels>
+    <labels>
+        <fullName>FV_Checklist_Summary</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Checklist summary</shortDescription>
+        <value>Ringkasan Pertemuan Terisi</value>
+    </labels>
+    <labels>
+        <fullName>FV_Checklist_Signature</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Checklist signature</shortDescription>
+        <value>Tanda Tangan / Alasan Penolakan</value>
+    </labels>
+    <labels>
+        <fullName>FV_Pipeline_Convert_Lead</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Pipeline convert lead</shortDescription>
+        <value>Konversi Prospek (Lead) menjadi Akun, Kontak &amp; Peluang Baru</value>
+    </labels>
+    <labels>
+        <fullName>FV_Pipeline_Create_Opp</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Pipeline create opp</shortDescription>
+        <value>Buat Peluang (Opportunity) Baru dari Kunjungan Ini</value>
+    </labels>
+    <labels>
+        <fullName>FV_Pipeline_Update_Opp</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Pipeline update opp</shortDescription>
+        <value>Perbarui Tahap &amp; Nilai Peluang Terhubung</value>
+    </labels>
+    <labels>
+        <fullName>FV_Btn_Checkout</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Button check out</shortDescription>
+        <value>Selesaikan Kunjungan &amp; Check-Out</value>
+    </labels>
+    <labels>
+        <fullName>FV_Short_Visit_Title</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Short visit warning title</shortDescription>
+        <value>Peringatan Kunjungan Singkat</value>
+    </labels>
+    <labels>
+        <fullName>FV_Short_Visit_Body</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Short visit warning body</shortDescription>
+        <value>Kunjungan baru berlangsung {0} menit (minimal {1} menit). Menyelesaikan sekarang akan menandai kunjungan sebagai Kunjungan Singkat dan mengurangi skor durasi.</value>
+    </labels>
+    <labels>
+        <fullName>FV_Btn_Stay</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Button stay in meeting</shortDescription>
+        <value>Tetap di Pertemuan</value>
+    </labels>
+    <labels>
+        <fullName>FV_Btn_Confirm_Early_Exit</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Button confirm early check out</shortDescription>
+        <value>Konfirmasi Selesai Awal</value>
+    </labels>
+    <labels>
+        <fullName>FV_Complete_Title</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Complete visit title</shortDescription>
+        <value>Kunjungan Berhasil Diselesaikan!</value>
+    </labels>
+    <labels>
+        <fullName>FV_Complete_Duration</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Complete duration text</shortDescription>
+        <value>Total Durasi: {0} Menit</value>
+    </labels>
+    <labels>
+        <fullName>FV_Score_Breakdown_Title</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Score breakdown title</shortDescription>
+        <value>Rincian Skor Telemetri (Otomatis)</value>
+    </labels>
+    <labels>
+        <fullName>FV_Score_Location</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Score location label</shortDescription>
+        <value>Skor Kepatuhan Lokasi</value>
+    </labels>
+    <labels>
+        <fullName>FV_Score_Duration</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Score duration label</shortDescription>
+        <value>Skor Durasi Pertemuan</value>
+    </labels>
+    <labels>
+        <fullName>FV_Score_Proof</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Score proof label</shortDescription>
+        <value>Skor Bukti Fisik &amp; Kepatuhan</value>
+    </labels>
+    <labels>
+        <fullName>FV_Score_Total</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Score total label</shortDescription>
+        <value>Total Skor Telemetri</value>
+    </labels>
+    <labels>
+        <fullName>FV_Btn_New_Visit</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Button new visit</shortDescription>
+        <value>Mulai Kunjungan Baru</value>
+    </labels>
+    <labels>
+        <fullName>FV_Draft_Saving</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Auto save saving</shortDescription>
+        <value>Menyimpan perubahan...</value>
+    </labels>
+    <labels>
+        <fullName>FV_Draft_Saved</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Auto save saved</shortDescription>
+        <value>Semua perubahan tersimpan</value>
+    </labels>
+    <labels>
+        <fullName>FV_Draft_Failed</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Auto save failed</shortDescription>
+        <value>Gagal menyimpan. Ketuk untuk mencoba lagi.</value>
+    </labels>
+    <labels>
+        <fullName>FV_Camera_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Camera error</shortDescription>
+        <value>Kamera tidak tersedia atau izin ditolak. Foto wajib diambil langsung dari kamera.</value>
+    </labels>
+    <labels>
+        <fullName>FV_Signature_Empty_Error</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Signature empty error</shortDescription>
+        <value>Mohon bubuhkan tanda tangan pada area yang tersedia sebelum menyimpan.</value>
+    </labels>
+    <labels>
+        <fullName>FV_Btn_Back</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Button back</shortDescription>
+        <value>Kembali</value>
+    </labels>
+    <labels>
+        <fullName>FV_Btn_Next</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Button next</shortDescription>
+        <value>Lanjut</value>
+    </labels>
+    <labels>
+        <fullName>FV_Btn_Cancel</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Button cancel</shortDescription>
+        <value>Batal</value>
+    </labels>
+    <labels>
+        <fullName>FV_Btn_Save</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Button save</shortDescription>
+        <value>Simpan</value>
+    </labels>
+    <labels>
+        <fullName>FV_Btn_Close</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Button close</shortDescription>
+        <value>Tutup</value>
+    </labels>
+    <labels>
+        <fullName>FV_Target_None_Found</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>No target found</shortDescription>
+        <value>Tidak ada target yang ditemukan</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Alert_Task_Subject</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Manager alert Task subject ({0} rep, {1} target)</shortDescription>
+        <value>Kunjungan perlu diperiksa – {0} ({1})</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Alert_Task_Body</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Manager alert Task description</shortDescription>
+        <value>Kunjungan oleh {0} ke {1} ditandai untuk diselidiki.
+Alasan: {2}
+Ringkasan audit AI: {3}</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Alert_Notif_Title</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Manager alert bell notification title</shortDescription>
+        <value>Kunjungan perlu diperiksa</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Alert_Notif_Body</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Manager alert bell notification body ({0} rep, {1} target)</shortDescription>
+        <value>Kunjungan {0} ke {1} ditandai untuk diselidiki. Buka untuk meninjau.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Alert_Email_Subject</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Manager alert email subject ({0} rep, {1} target)</shortDescription>
+        <value>[Taman Safari] Kunjungan perlu diperiksa – {0} ({1})</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Alert_Email_Body</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Manager alert email body</shortDescription>
+        <value>Halo {0},
+
+Kunjungan oleh {1} ke {2} ditandai untuk diselidiki.
+
+Alasan: {3}
+Ringkasan audit AI: {4}
+
+Buka kunjungan: {5}
+
+Terima kasih.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Alert_Audit_Pending</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Manager alert text while AI audit summary is not ready</shortDescription>
+        <value>Belum tersedia (penilaian AI masih berjalan).</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Alert_Reasons_None</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Manager alert text when no flag reason is recorded</shortDescription>
+        <value>Skor di bawah ambang batas.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Retry_Admin_Only</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Retry AI scoring: caller is not an admin</shortDescription>
+        <value>Hanya admin yang dapat mengulang penilaian AI.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Retry_Not_Failed</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Retry AI scoring: visit is not Failed</shortDescription>
+        <value>Penilaian AI hanya dapat diulang untuk kunjungan dengan status Gagal.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Retry_AI_Success</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Retry AI scoring: success toast</shortDescription>
+        <value>Penilaian AI diulang. Hasil akan muncul beberapa saat lagi.</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Retry_AI_Title</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Retry AI scoring: quick action title</shortDescription>
+        <value>Ulangi Penilaian AI</value>
+    </labels>
+    <labels>
+        <fullName>Visit_Err_Investigation_Status</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Lock: investigation status value not allowed for managers</shortDescription>
+        <value>Status investigasi hanya dapat diubah menjadi Dikecualikan / Valid atau Ditolak / Kunjungan Palsu.</value>
+    </labels>
+    <labels>
+        <fullName>FV_Badge_OutsideGeofence</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Outside geofence badge</shortDescription>
+        <value>Check-In di Luar Geofence</value>
+    </labels>
+    <labels>
+        <fullName>FV_Badge_ShortVisit</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Short visit badge</shortDescription>
+        <value>Kunjungan Singkat (&lt; 10 mnt)</value>
+    </labels>
+    <labels>
+        <fullName>FV_Badge_DuplicatePhoto</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Duplicate photo badge</shortDescription>
+        <value>Foto Terindikasi Duplikat</value>
+    </labels>
+    <labels>
+        <fullName>FV_Badge_MissingCheckOut</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Missing check out GPS badge</shortDescription>
+        <value>Lokasi Check-Out Tidak Ditemukan</value>
+    </labels>
+    <labels>
+        <fullName>FV_Badge_AiInjection</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: AI injection detected badge</shortDescription>
+        <value>Manipulasi Prompt AI Terdeteksi</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_CardTitle</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Card Title</shortDescription>
+        <value>Peta &amp; Audit Kunjungan</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_Target</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Target marker title</shortDescription>
+        <value>Target Kunjungan</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_CheckIn</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Check-in marker title</shortDescription>
+        <value>Check-In</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_CheckOut</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Check-out marker title</shortDescription>
+        <value>Check-Out</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_Photo</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Photo marker title</shortDescription>
+        <value>Foto Bukti</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_Signature</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Signature marker title</shortDescription>
+        <value>Tanda Tangan Klien</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_Address</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Address label</shortDescription>
+        <value>Alamat</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_LocationSource</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Location source label</shortDescription>
+        <value>Sumber Lokasi</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_Time</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Time label</shortDescription>
+        <value>Waktu</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_Distance</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Distance label</shortDescription>
+        <value>Jarak</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_Accuracy</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Accuracy label</shortDescription>
+        <value>Akurasi GPS</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_Duration</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Duration label</shortDescription>
+        <value>Durasi</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_Signer</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Signer label</shortDescription>
+        <value>Penandatangan</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_VerificationTitle</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Verification section title</shortDescription>
+        <value>Hasil Verifikasi &amp; Audit</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_Tier_Verified</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Verified tier label</shortDescription>
+        <value>Terverifikasi</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_Tier_Coaching</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Coaching needed tier label</shortDescription>
+        <value>Perlu Pembinaan</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_Tier_Flagged</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Flagged for investigation tier label</shortDescription>
+        <value>Perlu Investigasi</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_TotalScore</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Total score label</shortDescription>
+        <value>Skor Total</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_TelemetryScore</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Telemetry score label</shortDescription>
+        <value>Skor Telemetri</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_FraudReasons</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Fraud reasons title</shortDescription>
+        <value>Indikasi Anomali</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_AiSummaryTitle</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: AI audit summary title</shortDescription>
+        <value>Ringkasan Audit AI</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_InvestigationStatus</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Investigation status label</shortDescription>
+        <value>Status Investigasi</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_InvestigationNotes</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Investigation notes label</shortDescription>
+        <value>Catatan Investigasi</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_NoFraudReasons</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: No fraud reasons text</shortDescription>
+        <value>Tidak ada indikasi anomali</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_NoAiSummary</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: No AI summary text</shortDescription>
+        <value>Belum ada ringkasan audit AI</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_NoInvestigationNotes</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: No investigation notes text</shortDescription>
+        <value>Tidak ada catatan investigasi</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_Loading</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Loading text</shortDescription>
+        <value>Memuat data audit...</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_ErrorTitle</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: Error title</shortDescription>
+        <value>Gagal memuat data audit peta</value>
+    </labels>
+    <labels>
+        <fullName>FV_AuditMap_NoLocations</fullName>
+        <language>en_US</language>
+        <protected>false</protected>
+        <shortDescription>Audit Map: No locations text</shortDescription>
+        <value>Belum ada data koordinat lokasi untuk kunjungan ini.</value>
+    </labels>
+</CustomLabels>

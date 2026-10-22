@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Where the visit is in AI scoring. Blank means it was never queued (in progress or cancelled). Set only by the scoring services (visit-ai-scoring D1).</description>
+    <fullName>AI_Scoring_Status__c</fullName>
+    <label>AI Scoring Status</label>
+    <type>Picklist</type>
+    <valueSet>
+      <restricted>true</restricted>
+      <valueSetDefinition>
+        <sorted>false</sorted>
+        <value>
+          <fullName>Pending</fullName>
+          <default>false</default>
+          <label>Pending</label>
+        </value>
+        <value>
+          <fullName>Sent</fullName>
+          <default>false</default>
+          <label>Sent</label>
+        </value>
+        <value>
+          <fullName>Scored</fullName>
+          <default>false</default>
+          <label>Scored</label>
+        </value>
+        <value>
+          <fullName>Failed</fullName>
+          <default>false</default>
+          <label>Failed</label>
+        </value>
+      </valueSetDefinition>
+    </valueSet>
+</CustomField>

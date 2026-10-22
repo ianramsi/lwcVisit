@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ListView xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Flagged_Pending_Review</fullName>
+    <columns>NAME</columns>
+    <columns>OWNER.ALIAS</columns>
+    <columns>Account__c</columns>
+    <columns>Lead__c</columns>
+    <columns>Check_Out_Time__c</columns>
+    <columns>Total_Visit_Score__c</columns>
+    <columns>Visit_Verification_Tier__c</columns>
+    <filters>
+        <field>Visit_Verification_Tier__c</field>
+        <operation>equals</operation>
+        <value>Flagged for Investigation</value>
+    </filters>
+    <filters>
+        <field>Investigation_Status__c</field>
+        <operation>equals</operation>
+        <value>Pending Manager Review</value>
+    </filters>
+    <filterScope>Everything</filterScope>
+    <label>Flagged – Pending Review</label>
+</ListView>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomNotificationType xmlns="http://soap.sforce.com/2006/04/metadata">
+    <customNotifTypeName>Field_Visit_Flagged</customNotifTypeName>
+    <description>Tells a manager that a rep's field visit was flagged for investigation (visit-ai-scoring D9).</description>
+    <desktop>true</desktop>
+    <masterLabel>Field Visit Flagged</masterLabel>
+    <mobile>true</mobile>
+</CustomNotificationType>

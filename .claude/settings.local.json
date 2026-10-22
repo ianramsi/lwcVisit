@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(openspec list --json)"
+    ]
+  }
+}
